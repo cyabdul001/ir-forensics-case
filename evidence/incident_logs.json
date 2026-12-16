@@ -1,0 +1,68 @@
+[
+  {
+    "ts": "2026-12-16T14:22:10Z",
+    "source": "proxy",
+    "host": "gw-proxy-01",
+    "user": "svc-backup",
+    "src_ip": "10.20.4.18",
+    "dst": "198.51.100.88:443",
+    "action": "POST /upload",
+    "bytes_out": 18400000,
+    "detail": "large outbound transfer to external IP"
+  },
+  {
+    "ts": "2026-12-16T14:02:05Z",
+    "source": "auth",
+    "host": "idp-01",
+    "user": "rpatel",
+    "src_ip": "185.220.101.55",
+    "dst": "sso-portal",
+    "action": "login_success",
+    "bytes_out": 0,
+    "detail": "new ASN AS205100 country RO after 5 failures"
+  },
+  {
+    "ts": "2026-12-16T14:15:30Z",
+    "source": "endpoint",
+    "host": "app-db-01",
+    "user": "svc-backup",
+    "src_ip": "127.0.0.1",
+    "dst": "cron.d",
+    "action": "persistence_write",
+    "bytes_out": 0,
+    "detail": "added /etc/cron.d/sys-sync running python3 /tmp/.cache_worker.py"
+  },
+  {
+    "ts": "2026-12-16T14:06:12Z",
+    "source": "endpoint",
+    "host": "wkstn-rpatel",
+    "user": "rpatel",
+    "src_ip": "127.0.0.1",
+    "dst": "ssh",
+    "action": "outbound_ssh",
+    "bytes_out": 0,
+    "detail": "ssh rpatel@10.20.4.18 (app-db-01) from workstation"
+  },
+  {
+    "ts": "2026-12-16T14:00:10Z",
+    "source": "auth",
+    "host": "idp-01",
+    "user": "jchen",
+    "src_ip": "10.20.1.44",
+    "dst": "sso-portal",
+    "action": "login_success",
+    "bytes_out": 0,
+    "detail": "normal corporate subnet login"
+  },
+  {
+    "ts": "2026-12-16T14:11:45Z",
+    "source": "auth",
+    "host": "app-db-01",
+    "user": "svc-backup",
+    "src_ip": "10.20.4.18",
+    "dst": "local",
+    "action": "sudo_exec",
+    "bytes_out": 0,
+    "detail": "sudo su - via session pivoted from wkstn-rpatel"
+  }
+]
